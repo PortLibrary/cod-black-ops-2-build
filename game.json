@@ -1,0 +1,13 @@
+{
+  "repo": "CODBlackOPSIIiOS",
+  "revision": "73e96a14721b8b8d0636e1b3c82d61f1e7d6da49",
+  "title": "Call of Duty: Black Ops II",
+  "disc": "1",
+  "media": "05C7492A",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "3b679d48bfee1d2fdd6fdb826bd30481607c45307fd74aaa949045182ab3b3f4"
+    }
+  ]
+}
